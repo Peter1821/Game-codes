@@ -4,6 +4,8 @@ In here I will put code of my games.
 
 # Holy Combat
 
+Go to my releases to download and play the game.
+
 A turn-based RPG battler written in modern C++ (C++20). Choose a weapon and one
 of its abilities, then fight through escalating enemy formations to reach a final
 boss — one of two, with a rare secret boss. Combat runs on a tick-based "active
